@@ -1,0 +1,11 @@
+Icons on this site come from "Pixel free icons" by Streamline.
+
+Source: https://github.com/webalys-hq/streamline-vectors
+Package: @iconify-json/streamline-pixel
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Changes: redrawn on a 21 x 21 grid as inline SVG and filled with this
+site's colors. The three cats are redrawn from the cat icon. A center block was added to the cycle icon.
+The LinkedIn logo is a trademark of LinkedIn and is used only to link to a
+LinkedIn profile.
